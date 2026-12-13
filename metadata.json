@@ -1,0 +1,6 @@
+{
+  "name": "Bill se Excel",
+  "description": "Extract Indian GST bill data from photos, validate GST totals and duplicates, and export formula-safe Excel spreadsheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
